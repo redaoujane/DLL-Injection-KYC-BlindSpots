@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\dmn1\Documents\Codex\2026-11-22\windows-x64-c-minhook-usb-logitech\build\_deps\minhook-subbuild\CMakeFiles\79c27856aee3c050d892e989e8c6c154\minhook-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\dmn1\Documents\Codex\2026-11-22\windows-x64-c-minhook-usb-logitech\build\_deps\minhook-subbuild\CMakeFiles\79c27856aee3c050d892e989e8c6c154\minhook-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\dmn1\Documents\Codex\2026-11-22\windows-x64-c-minhook-usb-logitech\build\_deps\minhook-subbuild\CMakeFiles\79c27856aee3c050d892e989e8c6c154\minhook-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\dmn1\Documents\Codex\2026-11-22\windows-x64-c-minhook-usb-logitech\build\_deps\minhook-subbuild\CMakeFiles\79c27856aee3c050d892e989e8c6c154\minhook-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\dmn1\Documents\Codex\2026-11-22\windows-x64-c-minhook-usb-logitech\build\_deps\minhook-subbuild\CMakeFiles\79c27856aee3c050d892e989e8c6c154\minhook-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\dmn1\Documents\Codex\2026-11-22\windows-x64-c-minhook-usb-logitech\build\_deps\minhook-subbuild\CMakeFiles\79c27856aee3c050d892e989e8c6c154\minhook-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\dmn1\Documents\Codex\2026-11-22\windows-x64-c-minhook-usb-logitech\build\_deps\minhook-subbuild\CMakeFiles\79c27856aee3c050d892e989e8c6c154\minhook-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\dmn1\Documents\Codex\2026-11-22\windows-x64-c-minhook-usb-logitech\build\_deps\minhook-subbuild\CMakeFiles\79c27856aee3c050d892e989e8c6c154\minhook-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\dmn1\Documents\Codex\2026-11-22\windows-x64-c-minhook-usb-logitech\build\_deps\minhook-subbuild\CMakeFiles\562dfcea42cade589cf8b4b17ef27a22\minhook-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\dmn1\Documents\Codex\2026-11-22\windows-x64-c-minhook-usb-logitech\build\_deps\minhook-subbuild\CMakeFiles\ac74e4eb6171c88369b343416cb037e4\minhook-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\dmn1\Documents\Codex\2026-11-22\windows-x64-c-minhook-usb-logitech\build\_deps\minhook-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\dmn1\Documents\Codex\2026-11-22\windows-x64-c-minhook-usb-logitech\build\_deps\minhook-subbuild\CMakeFiles\minhook-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{D7BF114A-6433-3F28-9F97-7738652FEFE7}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

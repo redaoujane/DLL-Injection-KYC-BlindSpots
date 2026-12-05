@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/dmn1/Documents/Codex/2026-11-22/windows-x64-c-minhook-usb-logitech/build/_deps/minhook-subbuild/CMakeFiles/minhook-populate"
+		},
+		{
+			"file" : "C:/Users/dmn1/Documents/Codex/2026-11-22/windows-x64-c-minhook-usb-logitech/build/_deps/minhook-subbuild/CMakeFiles/ac74e4eb6171c88369b343416cb037e4/minhook-populate.rule"
+		},
+		{
+			"file" : "C:/Users/dmn1/Documents/Codex/2026-11-22/windows-x64-c-minhook-usb-logitech/build/_deps/minhook-subbuild/CMakeFiles/562dfcea42cade589cf8b4b17ef27a22/minhook-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/dmn1/Documents/Codex/2026-11-22/windows-x64-c-minhook-usb-logitech/build/_deps/minhook-subbuild/CMakeFiles/79c27856aee3c050d892e989e8c6c154/minhook-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/dmn1/Documents/Codex/2026-11-22/windows-x64-c-minhook-usb-logitech/build/_deps/minhook-subbuild/CMakeFiles/79c27856aee3c050d892e989e8c6c154/minhook-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/dmn1/Documents/Codex/2026-11-22/windows-x64-c-minhook-usb-logitech/build/_deps/minhook-subbuild/CMakeFiles/79c27856aee3c050d892e989e8c6c154/minhook-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/dmn1/Documents/Codex/2026-11-22/windows-x64-c-minhook-usb-logitech/build/_deps/minhook-subbuild/CMakeFiles/79c27856aee3c050d892e989e8c6c154/minhook-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/dmn1/Documents/Codex/2026-11-22/windows-x64-c-minhook-usb-logitech/build/_deps/minhook-subbuild/CMakeFiles/79c27856aee3c050d892e989e8c6c154/minhook-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/dmn1/Documents/Codex/2026-11-22/windows-x64-c-minhook-usb-logitech/build/_deps/minhook-subbuild/CMakeFiles/79c27856aee3c050d892e989e8c6c154/minhook-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/dmn1/Documents/Codex/2026-11-22/windows-x64-c-minhook-usb-logitech/build/_deps/minhook-subbuild/CMakeFiles/79c27856aee3c050d892e989e8c6c154/minhook-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/dmn1/Documents/Codex/2026-11-22/windows-x64-c-minhook-usb-logitech/build/_deps/minhook-subbuild/CMakeFiles/79c27856aee3c050d892e989e8c6c154/minhook-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"minhook-populate"
+		],
+		"name" : "minhook-populate"
+	}
+}

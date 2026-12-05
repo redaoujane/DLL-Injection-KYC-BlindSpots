@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\dmn1\Documents\Codex\2026-11-22\windows-x64-c-minhook-usb-logitech\src\CameraCapture\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\dmn1\Documents\Codex\2026-11-22\windows-x64-c-minhook-usb-logitech\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{84951104-5FCE-3B9C-86FB-458441D25B75}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

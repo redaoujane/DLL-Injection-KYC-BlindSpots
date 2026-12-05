@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\dmn1\Documents\Codex\2026-11-22\windows-x64-c-minhook-usb-logitech\work\verify-vtbl9\CMakeFiles\4fa706f9d3ea36f8862d05976b3fd73c\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{01EA44F2-77A7-33CA-BD39-53928AADEB84}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

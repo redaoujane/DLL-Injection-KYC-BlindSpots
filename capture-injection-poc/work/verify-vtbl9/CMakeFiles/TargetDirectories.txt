@@ -1,0 +1,12 @@
+C:/Users/dmn1/Documents/Codex/2026-11-22/windows-x64-c-minhook-usb-logitech/work/verify-vtbl9/CMakeFiles/HookCamera.dir
+C:/Users/dmn1/Documents/Codex/2026-11-22/windows-x64-c-minhook-usb-logitech/work/verify-vtbl9/CMakeFiles/Injector.dir
+C:/Users/dmn1/Documents/Codex/2026-11-22/windows-x64-c-minhook-usb-logitech/work/verify-vtbl9/CMakeFiles/CalibrationControl.dir
+C:/Users/dmn1/Documents/Codex/2026-11-22/windows-x64-c-minhook-usb-logitech/work/verify-vtbl9/CMakeFiles/CameraTestTarget.dir
+C:/Users/dmn1/Documents/Codex/2026-11-22/windows-x64-c-minhook-usb-logitech/work/verify-vtbl9/CMakeFiles/CameraCapture.dir
+C:/Users/dmn1/Documents/Codex/2026-11-22/windows-x64-c-minhook-usb-logitech/work/verify-vtbl9/CMakeFiles/CalibrationDashboard.dir
+C:/Users/dmn1/Documents/Codex/2026-11-22/windows-x64-c-minhook-usb-logitech/work/verify-vtbl9/CMakeFiles/INSTALL.dir
+C:/Users/dmn1/Documents/Codex/2026-11-22/windows-x64-c-minhook-usb-logitech/work/verify-vtbl9/CMakeFiles/ALL_BUILD.dir
+C:/Users/dmn1/Documents/Codex/2026-11-22/windows-x64-c-minhook-usb-logitech/work/verify-vtbl9/CMakeFiles/ZERO_CHECK.dir
+C:/Users/dmn1/Documents/Codex/2026-11-22/windows-x64-c-minhook-usb-logitech/work/verify-vtbl9/_deps/minhook-build/CMakeFiles/minhook.dir
+C:/Users/dmn1/Documents/Codex/2026-11-22/windows-x64-c-minhook-usb-logitech/work/verify-vtbl9/_deps/minhook-build/CMakeFiles/INSTALL.dir
+C:/Users/dmn1/Documents/Codex/2026-11-22/windows-x64-c-minhook-usb-logitech/work/verify-vtbl9/_deps/minhook-build/CMakeFiles/ALL_BUILD.dir
