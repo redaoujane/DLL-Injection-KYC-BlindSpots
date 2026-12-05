@@ -43,7 +43,7 @@ This repository is divided into two main parts: the **Presentation** and the **T
 ### 1. Presentation (`presentation_choladeck.pptx`)
 The full slide deck from the conference talk, covering the theoretical framework, the trust boundary diagram, and the layered defense model.
 
-### 2. Technical Proof-of-Concept (`windows-x64-c-minhook-usb-logitech/`)
+### 2. Technical Proof-of-Concept (`capture-injection-poc/`)
 This is a local test harness demonstrating the concept of **capture path manipulation** in a controlled environment.
 
 **What it does:**
