@@ -1,3 +1,0 @@
-C:/Users/dmn1/Documents/Codex/2026-11-22/windows-x64-c-minhook-usb-logitech/build/_deps/minhook-subbuild/CMakeFiles/minhook-populate.dir
-C:/Users/dmn1/Documents/Codex/2026-11-22/windows-x64-c-minhook-usb-logitech/build/_deps/minhook-subbuild/CMakeFiles/ALL_BUILD.dir
-C:/Users/dmn1/Documents/Codex/2026-11-22/windows-x64-c-minhook-usb-logitech/build/_deps/minhook-subbuild/CMakeFiles/ZERO_CHECK.dir
